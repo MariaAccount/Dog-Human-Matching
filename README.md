@@ -1,4 +1,4 @@
-\# Dog-Human Matching
+# Dog-Human Matching
 
 
 
@@ -6,31 +6,31 @@ Emparelhamento entre pessoas e cães com base na personalidade, usando o traço 
 
 
 
-\## Perguntas
+## Perguntas
 
 
 
-\_Por preencher (Fase 1).\_
+Por preencher (Fase 1).
 
 
 
-\## Regras de compatibilidade
+## Regras de compatibilidade
 
 
 
-\_Por preencher (Fase 1).\_
+Por preencher (Fase 1).
 
 
 
-\## Dados
+## Dados
 
 
 
-\_Por preencher (Fase 2).\_
+Por preencher (Fase 2)
 
 
 
-\## Como correr
+## Como correr
 
 
 
