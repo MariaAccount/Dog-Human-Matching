@@ -20,7 +20,7 @@ I compare three methods:
 - First come, first served will give high compatibility to early adopters and low compatibility to late ones, with more "at-risk" pairs than Gale-Shapley.
 - Because adopters and dogs rank each other with different criteria, the proposing side will get partners higher on its own preference list.
 
-**Design decision:** the dog dataset has one row per breed (~195). Each simulation samples the same number of humans, and the simulation is repeated 100 times with fixed seeds.
+**Design decision:** the dog dataset has one row per breed (194 after cleaning). Each simulation samples the same number of humans, and the simulation is repeated 100 times with fixed seeds.
 
 ## Compatibility rules
 
@@ -45,8 +45,6 @@ The AKC rates each breed from 1 to 5. Two of the traits used in the rules combin
 | Affection | *Affectionate With Family* | How much the dog seeks closeness and attention from its family |
 | Sociability | *Openness To Strangers* | How comfortable the dog is with people it does not know |
 | Demand | Average of *Mental Stimulation Needs* and (1 − *Trainability Level*) | How much effort the dog needs: high when it is hard to train and needs a lot of mental activity |
-
-Column names will be confirmed when the data is downloaded (Phase 2).
 
 ### Rules
 
@@ -102,15 +100,56 @@ Within each perspective, the weights of its rules are rescaled to sum to 1. The 
 
 ## Data
 
-
 Raw files are not stored in this repository (the Big Five file is too large for GitHub). Download them into `data/raw/`:
 
 | Dataset | File(s) | Source | Downloaded | License | Size |
 |---|---|---|---|---|---|
-| Big Five Personality Test (IPIP-FFM) | `data-final.csv`, `codebook.txt` | [Kaggle – tunguz](https://www.kaggle.com/datasets/tunguz/big-five-personality-test), originally from the Open-Source Psychometrics Project | 2026-11-30 | <license from Kaggle page> | ~1M responses |
-| AKC dog breed traits | `breed_traits.csv`, `trait_description.csv` | [TidyTuesday 2022-02-01](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-02-01), scraped from the American Kennel Club website | 2026-11-30 | <license / terms> | 195 breeds |
+| Big Five Personality Test (IPIP-FFM) | `data-final.csv`, `codebook.txt` | [Kaggle – tunguz](https://www.kaggle.com/datasets/tunguz/big-five-personality-test), originally from the [Open-Source Psychometrics Project](https://openpsychometrics.org/_rawdata/) | 2026-11-30 | No explicit license. The answers are anonymous and were published for research use | 1,015,341 responses |
+| AKC dog breed traits | `breed_traits.csv`, `trait_description.csv` | [TidyTuesday 2022-02-01](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-02-01), collected from the American Kennel Club website by [kkakey](https://github.com/kkakey/dog_traits_AKC) | 2026-11-30 | TidyTuesday repository: CC0 1.0. The ratings belong to the American Kennel Club and are used here for non-commercial, educational purposes | 195 breeds |
 
-**Known issue:** the "Plott Hounds" row in `breed_traits.csv` is malformed and is handled during cleaning (Phase 3).
+## Data cleaning
+
+All cleaning is done in [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb).
+
+### Humans (Big Five)
+
+Each person answered 50 questions on a 1–5 scale (10 per trait). Unreliable responses are removed step by step:
+
+| Step | Why | Rows left | Removed |
+|---|---|---|---|
+| Raw data | | 1,015,341 | |
+| Remove missing values | Rows with no answers | 1,013,558 | 1,783 |
+| Remove unanswered questions (0) | Each score needs all 10 answers of its trait | 874,434 | 139,124 |
+| Keep one response per IP address | Recommended by the dataset's codebook, to remove repeated submissions | 603,322 | 271,112 |
+| Remove the same answer to all 50 questions | The person most likely did not read the questions | 602,591 | 731 |
+| Remove tests finished in under 100 seconds | Less than 2 seconds per question is too fast to read and answer (my own threshold; the median time is 224 seconds) | **597,520** | 5,071 |
+
+59% of the responses are kept. Then:
+- **Reversed questions:** some questions point in the opposite direction of their trait (e.g. *"I don't talk a lot"* for extraversion). Their answers are flipped with `6 − x`, so that a high value always means "more of the trait". The check that every question correlates positively with its own score (all ≥ 0.44) confirms this was done correctly.
+- **Neuroticism:** the dataset calls this trait *Emotional Stability*, but most of its questions describe anxiety, so the score measures neuroticism (high = more anxious).
+- **Scores:** each trait is the average of its 10 answers, rescaled from 1–5 to 0–1.
+- **Sample:** a random sample of 5,000 people (seed 42) is saved for clustering and matching. The full data is kept for the SQL analysis by country.
+
+### Dogs (AKC breed traits)
+
+| Step | Why | Breeds left |
+|---|---|---|
+| Raw data | | 195 |
+| Fix breed names | 146 names contained invisible "non-breaking spaces" copied from the website, which make searches by name fail | 195 |
+| Remove invalid ratings | "Plott Hounds" has 0 in every rating, outside the 1–5 scale | **194** |
+
+The seven AKC columns used in the rules are rescaled from 1–5 to 0–1 and combined into the five dog traits described in [Compatibility rules](#dog-traits-akc-breed-characteristics).
+
+### What the data shows
+
+The two datasets were loaded into a SQLite database and explored with eight SQL queries (in [`sql/`](sql/)). The main findings:
+
+- **The people are mostly from English-speaking countries:** half are from the US (49.8%) and the top four countries (US, UK, Canada, Australia) make up 68%. Differences between countries are small (average neuroticism between 0.48 and 0.58).
+- **Most breeds are rated as very affectionate:** 68% of breeds have the maximum rating, so the affection rule (R3) separates dogs only weakly.
+- **Energy and playfulness go together:** more energetic breeds are also more playful on average, which supports combining the two columns into one energy trait.
+- **There are almost no calm breeds:** no breed has the lowest energy rating and only two have the second lowest. Very introverted adopters will tend to get lower scores on the energy rule (R1).
+- **Many breeds look the same:** there are only 104 different trait combinations among 194 breeds, so adopters will often rank several dogs equally. The matching needs a rule to break these ties.
+- **Anxious owners and demanding dogs are common:** 27.6% of people have high neuroticism and 29 breeds are both demanding and hard to train, so rules R2 and R5 will matter in the matching.
 
 ## How to run
 
@@ -122,4 +161,9 @@ _To be completed (Phase 6)._
 
 ## Limitations
 
-_To be completed._
+- **Breeds, not individual dogs:** every dog of the same breed gets the same profile, while real dogs vary a lot within a breed.
+- **The people are not representative:** they took an online test in English, and half are from the US.
+- **Self-reported personality:** the Big Five scores are what people say about themselves.
+- **The AKC ratings are coarse and positive:** whole numbers from 1 to 5, with a ceiling effect on affection and almost no calm breeds.
+- **No direct measure of anxiety in dogs:** adaptability is used instead.
+- **The compatibility rules are hypotheses:** they are based on a few studies and, for R5, on my own reasoning. They are not a validated model of adoption success.
