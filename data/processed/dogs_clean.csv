@@ -1,0 +1,195 @@
+dog_id,breed,energy,adaptability,affection,sociability,demand
+0,Retrievers (Labrador),1.0,1.0,1.0,1.0,0.375
+1,French Bulldogs,0.75,1.0,1.0,1.0,0.375
+2,German Shepherd Dogs,0.875,1.0,1.0,0.5,0.5
+3,Retrievers (Golden),0.625,1.0,1.0,1.0,0.375
+4,Bulldogs,0.625,0.5,0.75,0.75,0.375
+5,Poodles,0.875,0.75,1.0,1.0,0.5
+6,Beagles,0.75,0.75,0.5,0.5,0.625
+7,Rottweilers,0.625,0.75,1.0,0.5,0.5
+8,Pointers (German Shorthaired),0.875,0.75,1.0,0.75,0.5
+9,Dachshunds,0.625,0.75,1.0,0.75,0.375
+10,Pembroke Welsh Corgis,0.75,0.75,1.0,0.75,0.5
+11,Australian Shepherds,0.875,0.5,0.5,0.5,0.5
+12,Yorkshire Terriers,0.75,1.0,1.0,1.0,0.5
+13,Boxers,0.75,0.5,0.75,0.75,0.5
+14,Great Danes,0.75,0.75,1.0,0.5,0.625
+15,Siberian Huskies,1.0,0.75,1.0,1.0,0.625
+16,Cavalier King Charles Spaniels,0.5,0.5,1.0,0.75,0.375
+17,Doberman Pinschers,0.875,0.75,1.0,0.75,0.375
+18,Miniature Schnauzers,0.625,1.0,1.0,0.5,0.375
+19,Shih Tzu,0.5,1.0,1.0,0.5,0.375
+20,Boston Terriers,0.875,0.5,1.0,1.0,0.375
+21,Bernese Mountain Dogs,0.75,0.75,1.0,0.75,0.375
+22,Pomeranians,0.5,0.75,1.0,0.5,0.5
+23,Havanese,0.75,1.0,1.0,1.0,0.375
+24,Cane Corso,0.625,0.5,0.75,0.5,0.375
+25,Spaniels (English Springer),0.75,0.75,1.0,0.75,0.375
+26,Shetland Sheepdogs,0.875,1.0,1.0,0.25,0.375
+27,Brittanys,0.875,0.5,0.5,0.5,0.375
+28,Pugs,0.75,1.0,1.0,1.0,0.375
+29,Spaniels (Cocker),0.625,0.75,0.75,0.75,0.375
+30,Miniature American Shepherds,0.875,0.75,1.0,0.5,0.5
+31,Border Collies,1.0,1.0,1.0,0.75,0.5
+32,Mastiffs,0.5,0.75,1.0,0.5,0.5
+33,Chihuahuas,0.75,0.75,0.75,0.25,0.5
+34,Vizslas,1.0,1.0,1.0,0.75,0.5
+35,Basset Hounds,0.375,0.5,0.5,0.5,0.5
+36,Belgian Malinois,0.625,0.5,0.5,0.5,0.375
+37,Maltese,0.5,0.75,1.0,0.5,0.5
+38,Weimaraners,1.0,0.75,1.0,0.5,0.5
+39,Collies,0.625,0.75,0.75,0.5,0.375
+40,Newfoundlands,0.5,0.75,1.0,1.0,0.5
+41,Rhodesian Ridgebacks,0.5,0.75,1.0,0.5,0.5
+42,Shiba Inu,0.5,0.5,1.0,0.5,0.75
+43,West Highland White Terriers,0.875,0.75,1.0,0.75,0.625
+44,Bichons Frises,0.75,0.75,1.0,1.0,0.375
+45,Bloodhounds,0.5,0.5,0.75,0.5,0.375
+46,Spaniels (English Cocker),0.5,0.75,1.0,0.75,0.5
+47,Akitas,0.625,0.5,0.5,0.25,0.5
+48,Portuguese Water Dogs,1.0,1.0,1.0,0.75,0.5
+49,Retrievers (Chesapeake Bay),0.625,0.75,0.75,0.5,0.375
+50,Dalmatians,0.75,0.75,1.0,0.75,0.5
+51,St. Bernards,0.5,0.75,1.0,0.5,0.5
+52,Papillons,0.875,1.0,1.0,1.0,0.5
+53,Australian Cattle Dogs,0.75,0.5,0.5,0.5,0.5
+54,Bullmastiffs,0.625,0.5,0.75,0.5,0.5
+55,Samoyeds,0.875,0.75,1.0,1.0,0.5
+56,Scottish Terriers,0.625,0.75,1.0,0.5,0.625
+57,Soft Coated Wheaten Terriers,0.625,0.5,1.0,0.5,0.5
+58,Whippets,0.75,0.5,1.0,0.5,0.625
+59,Pointers (German Wirehaired),0.875,0.75,1.0,0.75,0.375
+60,Chinese Shar-Pei,0.5,0.75,0.75,0.5,0.5
+61,Airedale Terriers,0.5,0.5,0.5,0.5,0.5
+62,Wirehaired Pointing Griffons,0.875,0.75,1.0,1.0,0.5
+63,Bull Terriers,0.75,0.5,0.75,0.75,0.625
+64,Alaskan Malamutes,0.625,0.5,0.5,0.5,0.25
+65,Cardigan Welsh Corgis,0.75,0.5,0.75,0.75,0.5
+66,Giant Schnauzers,0.875,0.75,1.0,0.5,0.375
+67,Old English Sheepdogs,0.625,0.75,1.0,0.5,0.5
+68,Italian Greyhounds,0.625,0.75,1.0,1.0,0.375
+69,Great Pyrenees,0.5,0.5,1.0,0.5,0.5
+70,Dogues de Bordeaux,0.5,0.75,1.0,0.5,0.5
+71,Russell Terriers,1.0,0.75,1.0,1.0,0.75
+72,Cairn Terriers,0.625,0.5,0.75,0.5,0.5
+73,Irish Wolfhounds,0.5,0.5,1.0,0.5,0.5
+74,Setters (Irish),1.0,0.75,1.0,1.0,0.5
+75,Greater Swiss Mountain Dogs,0.75,0.5,1.0,1.0,0.5
+76,Miniature Pinschers,0.875,0.75,1.0,0.5,0.75
+77,Lhasa Apsos,0.5,1.0,1.0,0.5,0.5
+78,Chinese Crested,0.5,0.75,0.75,0.75,0.375
+79,Coton de Tulear,0.625,0.75,1.0,1.0,0.375
+80,Staffordshire Bull Terriers,0.75,1.0,1.0,0.75,0.375
+81,American Staffordshire Terriers,0.5,0.5,1.0,0.75,0.5
+82,Rat Terriers,0.875,0.75,1.0,1.0,0.5
+83,Chow Chows,0.5,0.5,0.75,0.25,0.5
+84,Anatolian Shepherd Dogs,0.5,0.5,0.0,0.0,0.625
+85,Basenjis,0.625,0.5,0.5,0.5,0.75
+86,Spaniels (Boykin),0.75,0.75,0.5,0.5,0.375
+87,Lagotti Romagnoli,0.75,0.75,1.0,0.75,0.5
+88,Brussels Griffons,0.625,0.75,0.75,0.75,0.375
+89,Retrievers (Nova Scotia Duck Tolling),1.0,0.75,1.0,0.5,0.375
+90,Norwegian Elkhounds,0.75,0.75,1.0,0.75,0.5
+91,Standard Schnauzers,0.625,0.75,1.0,0.5,0.5
+92,Dogo Argentinos,0.875,0.75,1.0,0.75,0.375
+93,Bouviers des Flandres,0.625,0.5,0.5,0.5,0.375
+94,Pekingese,0.625,0.75,1.0,0.5,0.5
+95,Keeshonden,0.875,1.0,1.0,1.0,0.375
+96,Border Terriers,0.625,0.75,0.75,0.75,0.375
+97,Leonbergers,0.5,0.75,1.0,1.0,0.375
+98,Tibetan Terriers,0.625,0.75,1.0,0.5,0.625
+99,Neapolitan Mastiffs,0.25,0.5,0.5,0.5,0.5
+100,Setters (English),0.625,0.75,1.0,0.75,0.5
+101,Retrievers (Flat-Coated),1.0,1.0,1.0,1.0,0.375
+102,Borzois,0.625,0.5,0.5,0.5,0.75
+103,Fox Terriers (Wire),0.75,0.75,1.0,1.0,0.5
+104,Miniature Bull Terriers,0.75,0.75,1.0,0.5,0.625
+105,Belgian Tervuren,0.625,0.5,0.5,0.5,0.375
+106,Setters (Gordon),0.75,0.75,1.0,0.5,0.375
+107,Silky Terriers,0.625,0.75,1.0,0.75,0.375
+108,Norwich Terriers,0.75,0.75,1.0,1.0,0.625
+109,Spinoni Italiani,0.5,0.5,1.0,0.5,0.375
+110,Japanese Chin,0.5,0.75,1.0,0.5,0.5
+111,Welsh Terriers,0.75,0.75,1.0,1.0,0.5
+112,Toy Fox Terriers,0.75,0.75,1.0,1.0,0.375
+113,Schipperkes,0.625,0.75,1.0,0.5,0.375
+114,Parson Russell Terriers,0.875,0.75,1.0,0.5,0.5
+115,Pointers,0.75,0.75,1.0,0.75,0.375
+116,Belgian Sheepdogs,0.625,0.5,0.5,0.5,0.375
+117,Tibetan Spaniels,0.625,0.75,1.0,0.75,0.5
+118,American Eskimo Dogs,0.625,0.75,1.0,1.0,0.375
+119,Irish Terriers,0.5,0.75,1.0,0.5,0.625
+120,Beaucerons,0.75,0.5,0.5,0.25,0.5
+121,Afghan Hounds,0.625,0.5,0.5,0.5,0.75
+122,Boerboels,0.5,0.5,1.0,0.5,0.5
+123,Fox Terriers (Smooth),0.75,0.75,1.0,0.5,0.5
+124,Bearded Collies,0.75,0.75,0.75,0.75,0.5
+125,Black Russian Terriers,0.625,0.75,0.5,0.25,0.5
+126,Black and Tan Coonhounds,0.5,0.75,0.75,0.5,0.5
+127,Spaniels (Welsh Springer),0.625,0.75,1.0,0.0,0.375
+128,American Hairless Terriers,0.5,1.0,1.0,0.5,0.25
+129,Norfolk Terriers,0.75,0.75,1.0,1.0,0.625
+130,Xoloitzcuintli,0.75,0.75,1.0,0.5,0.5
+131,Manchester Terriers,0.75,0.75,1.0,0.5,0.375
+132,Kerry Blue Terriers,0.625,0.5,1.0,0.5,0.625
+133,Australian Terriers,0.75,0.5,0.5,0.5,0.5
+134,Spaniels (Clumber),0.5,0.75,0.75,0.75,0.375
+135,Lakeland Terriers,0.625,0.75,1.0,0.5,0.625
+136,Bluetick Coonhounds,0.625,0.5,0.5,0.5,0.375
+137,English Toy Spaniels,0.625,0.75,1.0,0.5,0.5
+138,German Pinschers,0.875,0.5,1.0,0.5,0.375
+139,Tibetan Mastiffs,0.5,0.5,0.75,0.0,0.625
+140,Bedlington Terriers,0.625,0.5,0.5,0.5,0.5
+141,Greyhounds,0.625,0.75,0.75,0.5,0.5
+142,Pulik,0.5,0.75,1.0,0.5,0.5
+143,Salukis,0.625,0.5,1.0,0.5,0.75
+144,Barbets,0.5,0.5,0.75,0.5,0.375
+145,Redbone Coonhounds,0.5,0.75,1.0,0.5,0.625
+146,Swedish Vallhunds,0.75,0.75,1.0,0.5,0.5
+147,Sealyham Terriers,0.5,0.75,1.0,0.75,0.5
+148,Spanish Water Dogs,0.75,0.5,1.0,0.5,0.625
+149,Briards,0.5,0.5,0.5,0.5,0.5
+150,Berger Picards,0.625,0.5,0.5,0.5,0.5
+151,Entlebucher Mountain Dogs,0.75,0.75,1.0,0.5,0.625
+152,Treeing Walker Coonhounds,0.875,0.75,1.0,0.5,0.5
+153,Icelandic Sheepdogs,0.625,0.75,1.0,0.5,0.5
+154,Wirehaired Vizslas,1.0,0.75,1.0,1.0,0.5
+155,Pumik,0.875,0.75,1.0,0.5,0.5
+156,Portuguese Podengo Pequenos,0.75,0.75,1.0,0.5,0.625
+157,Spaniels (American Water),0.5,0.5,0.5,0.5,0.25
+158,Retrievers (Curly-Coated),0.75,0.75,1.0,0.5,0.375
+159,Spaniels (Field),0.5,0.75,1.0,0.75,0.25
+160,Lowchen,0.625,0.75,1.0,0.5,0.375
+161,Nederlandse Kooikerhondjes,0.625,0.75,1.0,0.75,0.375
+162,Affenpinschers,0.5,0.75,0.5,1.0,0.5
+163,Petits Bassets Griffons Vendeens,0.75,0.75,0.75,0.75,0.625
+164,Finnish Lapphunds,0.5,0.75,1.0,0.75,0.375
+165,Scottish Deerhounds,0.5,0.5,1.0,0.5,0.5
+166,Norwegian Buhunds,0.625,0.75,1.0,0.5,0.625
+167,Glen of Imaal Terriers,0.5,0.75,1.0,0.5,0.5
+168,Setters (Irish Red and White),0.75,1.0,1.0,1.0,0.25
+169,Ibizan Hounds,0.875,0.75,1.0,0.5,0.75
+170,Spaniels (Sussex),0.625,0.75,1.0,0.5,0.375
+171,Bergamasco Sheepdogs,0.5,0.5,0.5,0.5,0.5
+172,Spaniels (Irish Water),0.75,0.75,1.0,0.5,0.375
+173,Polish Lowland Sheepdogs,0.625,1.0,1.0,0.5,0.5
+174,Otterhounds,0.5,0.75,1.0,0.75,0.375
+175,Kuvaszok,0.5,0.75,1.0,0.5,0.25
+176,Komondorok,0.5,0.5,1.0,0.5,0.375
+177,Cirnechi dell’Etna,0.625,0.75,0.75,0.5,0.375
+178,Pharaoh Hounds,0.625,0.5,1.0,0.5,0.5
+179,Dandie Dinmont Terriers,0.5,0.5,0.75,0.75,0.375
+180,Pyrenean Shepherds,1.0,0.75,1.0,0.5,0.5
+181,Skye Terriers,0.5,0.5,1.0,0.5,0.5
+182,Canaan Dogs,0.5,0.5,0.5,0.5,0.375
+183,American English Coonhounds,0.625,0.5,0.5,0.5,0.5
+184,Chinooks,0.5,0.75,0.75,0.5,0.375
+185,Finnish Spitz,0.75,0.75,1.0,0.5,0.625
+186,Grand Basset Griffon Vendeens,0.875,0.75,1.0,1.0,0.625
+187,Sloughis,0.625,0.5,0.75,0.25,0.5
+188,Harriers,0.75,0.75,1.0,0.75,0.5
+189,Cesky Terriers,0.5,0.75,0.75,0.75,0.5
+190,American Foxhounds,0.625,0.5,0.5,0.5,0.5
+191,Azawakhs,0.5,0.5,0.5,0.0,0.625
+192,English Foxhounds,0.75,0.75,1.0,0.75,0.5
+193,Norwegian Lundehunds,0.5,0.5,0.5,0.5,0.5
