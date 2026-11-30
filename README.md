@@ -107,8 +107,8 @@ Raw files are not stored in this repository (the Big Five file is too large for 
 
 | Dataset | File(s) | Source | Downloaded | License | Size |
 |---|---|---|---|---|---|
-| Big Five Personality Test (IPIP-FFM) | `data-final.csv`, `codebook.txt` | [Kaggle – tunguz](https://www.kaggle.com/datasets/tunguz/big-five-personality-test), originally from the Open-Source Psychometrics Project | <YYYY-MM-DD> | <license from Kaggle page> | ~1M responses |
-| AKC dog breed traits | `breed_traits.csv`, `trait_description.csv` | [TidyTuesday 2022-02-01](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-02-01), scraped from the American Kennel Club website | <YYYY-MM-DD> | <license / terms> | <n> breeds |
+| Big Five Personality Test (IPIP-FFM) | `data-final.csv`, `codebook.txt` | [Kaggle – tunguz](https://www.kaggle.com/datasets/tunguz/big-five-personality-test), originally from the Open-Source Psychometrics Project | 2026-11-30 | <license from Kaggle page> | ~1M responses |
+| AKC dog breed traits | `breed_traits.csv`, `trait_description.csv` | [TidyTuesday 2022-02-01](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-02-01), scraped from the American Kennel Club website | 2026-11-30 | <license / terms> | 195 breeds |
 
 **Known issue:** the "Plott Hounds" row in `breed_traits.csv` is malformed and is handled during cleaning (Phase 3).
 
