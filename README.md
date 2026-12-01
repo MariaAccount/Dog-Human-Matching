@@ -4,9 +4,30 @@ Can a matching algorithm pair adopters with dogs that suit their personality bet
 
 This project scores how well each adopter fits each dog breed, using the Big Five personality traits for people and American Kennel Club (AKC) ratings for dogs. It then compares three ways of pairing them.
 
-## Key results
+**Status:** in progress. Data cleaning and SQL analysis are complete; the matching model is in development.
 
-_To be completed (Phase 6)._
+## Project status
+
+| Phase | What I did / will do | Tools | Status |
+|---|---|---|---|
+| 0. Setup | Repository, folder structure and Python environment | Git, GitHub, conda | Done |
+| 1. Research design | Defined the question and five compatibility rules based on published studies | | Done |
+| 2. Data | Collected two public datasets and documented sources and licenses | | Done |
+| 3. Cleaning and exploration | Cleaned 1M+ survey responses and 195 dog breeds; explored both with 8 SQL queries | Python (pandas), SQL (SQLite), Jupyter | Done |
+| 4. Clustering | Group adopters and dogs into personality profiles | scikit-learn | Next |
+| 5. Matching | Compatibility scores and three matching methods, with unit tests | Python, pytest | Planned |
+| 6. Evaluation | Compare the methods over 100 simulations and test different rule weights | pandas, Matplotlib, seaborn | Planned |
+| 7. Dashboard | Interactive summary of the results | Power BI | Planned |
+| 8. Automation | Run the tests automatically on every change | GitHub Actions | Planned |
+
+## Findings so far
+
+- **Data quality:** 41% of the raw survey responses were unreliable and removed. The biggest issue was repeated submissions from the same IP address (271,112 responses).
+- **The people are not representative:** half are from the US, and the top four countries are all English-speaking.
+- **The breed data has limits:** 68% of breeds have the maximum affection rating and almost no breed is calm, so very introverted adopters will have fewer good options.
+- **Many breeds look the same:** only 104 different trait combinations among 194 breeds, so the matching needs a rule to break ties.
+
+Final results will be added after the evaluation (Phase 6).
 
 ## Approach
 
@@ -43,7 +64,7 @@ Raw files are not stored in this repository (the Big Five file is too large for 
 | Big Five Personality Test (IPIP-FFM) | `data-final.csv`, `codebook.txt` | [Kaggle – tunguz](https://www.kaggle.com/datasets/tunguz/big-five-personality-test), originally from the [Open-Source Psychometrics Project](https://openpsychometrics.org/_rawdata/) | 2026-11-30 | No explicit license. The answers are anonymous and were published for research use | 1,015,341 responses |
 | AKC dog breed traits | `breed_traits.csv`, `trait_description.csv` | [TidyTuesday 2022-02-01](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-02-01), collected from the American Kennel Club website by [kkakey](https://github.com/kkakey/dog_traits_AKC) | 2026-11-30 | TidyTuesday repository: CC0 1.0. The ratings belong to the American Kennel Club and are used here for non-commercial, educational purposes | 195 breeds |
 
-After cleaning, **597,520 people** and **194 breeds** remain. Data was explored with [SQL queries](sql/) on a SQLite database. Main findings: half of the people are from the US, 68% of breeds have the maximum affection rating, and there are almost no calm breeds. See [Data cleaning and exploration](docs/data_cleaning.md).
+After cleaning, **597,520 people** and **194 breeds** remain. Data was explored with [SQL queries](sql/) on a SQLite database. See [Data cleaning and exploration](docs/data_cleaning.md).
 
 ## Project structure
 
@@ -74,4 +95,5 @@ _To be completed._
 
 ## Tools
 
-Python (pandas, NumPy, scikit-learn, Matplotlib, seaborn), SQL (SQLite), Jupyter, pytest, Power BI.
+- **Used so far:** Python (pandas, NumPy), SQL (SQLite), Jupyter, Git and GitHub, conda.
+- **Planned:** scikit-learn, Matplotlib, seaborn, pytest, Power BI, GitHub Actions.
