@@ -33,10 +33,10 @@ All traits are rescaled to 0–1 before scoring (`h` = human trait, `d` = dog tr
 | # | Human trait | Dog trait | Formula | Why | Evidence |
 |---|---|---|---|---|---|
 | R1 | Extraversion | Energy | if `d > h`: `1 − (d − h)`; else `1 − 0.5 × (h − d)` | Active people suit active dogs. A dog with much more energy than its owner is one of the most common reasons dogs are returned to shelters, so this case is penalised twice as much as a dog that is calmer than its owner | Moderate (Turcsán et al., 2012; Salman et al., 1998) |
-| R2 | Neuroticism | Adaptability | `1 − N × (1 − Adaptability)` | An anxious owner and a sensitive dog can make each other more stressed. A calm owner is fine with any dog, so only that combination is penalised | Moderate (Podberscek & Serpell, 1997; Sundman et al., 2019) |
+| R2 | Neuroticism | Adaptability | `1 − h × (1 − d)` | An anxious owner and a sensitive dog can make each other more stressed. A calm owner is fine with any dog, so only that combination is penalised | Moderate (Podberscek & Serpell, 1997; Sundman et al., 2019) |
 | R3 | Agreeableness | Affection | `1 − abs(h − d)` | Warm, affectionate people tend to enjoy affectionate dogs; more reserved people may prefer a more independent dog | Weak–moderate (Turcsán et al., 2012; Gosling et al., 2003) |
 | R4 | Extraversion | Sociability | `1 − abs(h − d)` | Sociable people meet others more often, so a dog that is comfortable with strangers fits their lifestyle | Weak–moderate (Turcsán et al., 2012) |
-| R5 | Conscientiousness | Demand | `1 − (1 − C) × Demand` | A dog that is hard to train and needs a lot of mental activity requires a consistent, organised owner. An organised owner is fine with any dog, so only that combination is penalised | Weak (own hypothesis) |
+| R5 | Conscientiousness | Demand | `1 − (1 − h) × d` | A dog that is hard to train and needs a lot of mental activity requires a consistent, organised owner. An organised owner is fine with any dog, so only that combination is penalised | Weak (own hypothesis) |
 
 ## Two perspectives
 
